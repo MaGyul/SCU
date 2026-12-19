@@ -8,8 +8,8 @@
         },
         "game-overlay.x64.dll": {
             "url": "{base}/game-overlay.x64.dll",
-            "md5": "cc6d1c1221de0badc87882c8077e1b07",
-            "sha256": "89e34cb477cb3c7ecbddabfa7f19efc4862e9f852ed411101f00d07a825de27c"
+            "md5": "a2e9ddcbdfab7a5028f4924088e198be",
+            "sha256": "7b0d2af5df7521b186c7766cc767d5d7df2314e9705f932f18e22a3194b5acc2"
         },
         "SUC.dll": {
             "url": "{base}/SUC.dll",
