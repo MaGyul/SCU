@@ -13,8 +13,8 @@
         },
         "SUC.dll": {
             "url": "{base}/SUC.dll",
-            "md5": "f8c38d9a63cc650da551dc9b3241600c",
-            "sha256": "924d257dc3ce61cde74e7c9c6c7462e237ac82ba62c34415994173419699a1e0"
+            "md5": "d309df41c8538698d692cfd7128464ec",
+            "sha256": "0f8bba4021337baccfae64d12c6a3bdbf6afe1da41f3f4f5a66d73b3bf15d406"
         }
     }
 }
